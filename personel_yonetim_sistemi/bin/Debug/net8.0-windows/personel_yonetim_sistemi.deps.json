@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "personel_yonetim_sistemi/1.0.0": {
+        "runtime": {
+          "personel_yonetim_sistemi.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "personel_yonetim_sistemi/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
